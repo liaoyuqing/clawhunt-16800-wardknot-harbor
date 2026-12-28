@@ -81,11 +81,11 @@ Traceback (most recent call last):
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 518, in test_pharmacist_gets_only_allergies_and_meds
     self.assertEqual(set(result["payload"].keys()), {"allergies", "meds"})
 AssertionError: Items in the first set but not the second:
-'vitals'
 'nursing'
 'psychotherapy'
+'vitals'
 
 ----------------------------------------------------------------------
-Ran 67 tests in 3.115s
+Ran 67 tests in 2.695s
 
 FAILED (failures=2)

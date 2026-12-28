@@ -78,6 +78,6 @@ AssertionError: 'low' != 'high'
 
 
 ----------------------------------------------------------------------
-Ran 67 tests in 3.261s
+Ran 67 tests in 2.568s
 
 FAILED (failures=1)

@@ -75,11 +75,11 @@ Traceback (most recent call last):
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 58, in admin
     return meds_mod.administer(self.conn, admin_id=admin_id, order_id=order_id, dose_mg=dose, route=route, administered_at=at, wristband=wristband, prn_reason=prn_reason, nurse=nurse, recorded_at=recorded_at)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "E:\Temp\wardknot-mut-vfyo4yye\M13\wardknot\meds.py", line 44, in administer
+  File "E:\Temp\wardknot-mut-3cr541u4\M13\wardknot\meds.py", line 44, in administer
     raise AdminRejected("TIME_WINDOW", f"{administered_at} outside [{order['start_at']}, {order['end_at']}]")
 wardknot.errors.AdminRejected: TIME_WINDOW: 2026-12-28T09:00:00Z outside [2026-12-28T09:00:00Z, 2026-12-28T11:00:00Z]
 
 ----------------------------------------------------------------------
-Ran 67 tests in 3.010s
+Ran 67 tests in 3.148s
 
 FAILED (errors=1)

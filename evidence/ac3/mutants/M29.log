@@ -72,7 +72,7 @@ ERROR: test_crash_at_batch_boundary_then_resume (test_wardknot.TestG11Migration.
 Traceback (most recent call last):
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 682, in test_crash_at_batch_boundary_then_resume
     migrate_mod.migrate(legacy, self.conn, batch=10, crash_after=21, now=TS)
-  File "E:\Temp\wardknot-mut-vfyo4yye\M29\wardknot\migrate.py", line 126, in migrate
+  File "E:\Temp\wardknot-mut-3cr541u4\M29\wardknot\migrate.py", line 126, in migrate
     new_conn.execute(
 sqlite3.IntegrityError: UNIQUE constraint failed: mig_charts.legacy_id
 
@@ -82,7 +82,7 @@ ERROR: test_crash_mid_batch_then_resume_has_no_duplicates_or_gaps (test_wardknot
 Traceback (most recent call last):
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 663, in test_crash_mid_batch_then_resume_has_no_duplicates_or_gaps
     migrate_mod.migrate(legacy, self.conn, batch=10, crash_after=17, now=TS)
-  File "E:\Temp\wardknot-mut-vfyo4yye\M29\wardknot\migrate.py", line 126, in migrate
+  File "E:\Temp\wardknot-mut-3cr541u4\M29\wardknot\migrate.py", line 126, in migrate
     new_conn.execute(
 sqlite3.IntegrityError: UNIQUE constraint failed: mig_charts.legacy_id
 
@@ -93,7 +93,7 @@ Traceback (most recent call last):
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 648, in test_full_migration_copies_all_rows_exactly
     result = migrate_mod.migrate(legacy, self.conn, batch=7, now=TS)
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "E:\Temp\wardknot-mut-vfyo4yye\M29\wardknot\migrate.py", line 126, in migrate
+  File "E:\Temp\wardknot-mut-3cr541u4\M29\wardknot\migrate.py", line 126, in migrate
     new_conn.execute(
 sqlite3.IntegrityError: UNIQUE constraint failed: mig_charts.legacy_id
 
@@ -103,7 +103,7 @@ ERROR: test_rerun_after_completion_is_idempotent (test_wardknot.TestG11Migration
 Traceback (most recent call last):
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 692, in test_rerun_after_completion_is_idempotent
     migrate_mod.migrate(legacy, self.conn, batch=5, now=TS)
-  File "E:\Temp\wardknot-mut-vfyo4yye\M29\wardknot\migrate.py", line 126, in migrate
+  File "E:\Temp\wardknot-mut-3cr541u4\M29\wardknot\migrate.py", line 126, in migrate
     new_conn.execute(
 sqlite3.IntegrityError: UNIQUE constraint failed: mig_charts.legacy_id
 
@@ -113,7 +113,7 @@ ERROR: test_resume_continues_from_exact_checkpoint_pk (test_wardknot.TestG11Migr
 Traceback (most recent call last):
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 704, in test_resume_continues_from_exact_checkpoint_pk
     migrate_mod.migrate(legacy, self.conn, batch=5, crash_after=8, now=TS)
-  File "E:\Temp\wardknot-mut-vfyo4yye\M29\wardknot\migrate.py", line 126, in migrate
+  File "E:\Temp\wardknot-mut-3cr541u4\M29\wardknot\migrate.py", line 126, in migrate
     new_conn.execute(
 sqlite3.IntegrityError: UNIQUE constraint failed: mig_charts.legacy_id
 
@@ -126,7 +126,7 @@ Traceback (most recent call last):
                 ^^^^^^^^^^^^^^^^^^
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 720, in migrate_all
     migrate_mod.migrate(legacy, self.conn, batch=25, now=TS)
-  File "E:\Temp\wardknot-mut-vfyo4yye\M29\wardknot\migrate.py", line 126, in migrate
+  File "E:\Temp\wardknot-mut-3cr541u4\M29\wardknot\migrate.py", line 126, in migrate
     new_conn.execute(
 sqlite3.IntegrityError: UNIQUE constraint failed: mig_charts.legacy_id
 
@@ -139,7 +139,7 @@ Traceback (most recent call last):
                 ^^^^^^^^^^^^^^^^^^
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 720, in migrate_all
     migrate_mod.migrate(legacy, self.conn, batch=25, now=TS)
-  File "E:\Temp\wardknot-mut-vfyo4yye\M29\wardknot\migrate.py", line 126, in migrate
+  File "E:\Temp\wardknot-mut-3cr541u4\M29\wardknot\migrate.py", line 126, in migrate
     new_conn.execute(
 sqlite3.IntegrityError: UNIQUE constraint failed: mig_charts.legacy_id
 
@@ -152,7 +152,7 @@ Traceback (most recent call last):
                 ^^^^^^^^^^^^^^^^^^
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 720, in migrate_all
     migrate_mod.migrate(legacy, self.conn, batch=25, now=TS)
-  File "E:\Temp\wardknot-mut-vfyo4yye\M29\wardknot\migrate.py", line 126, in migrate
+  File "E:\Temp\wardknot-mut-3cr541u4\M29\wardknot\migrate.py", line 126, in migrate
     new_conn.execute(
 sqlite3.IntegrityError: UNIQUE constraint failed: mig_charts.legacy_id
 
@@ -165,7 +165,7 @@ Traceback (most recent call last):
                 ^^^^^^^^^^^^^^^^^^
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 720, in migrate_all
     migrate_mod.migrate(legacy, self.conn, batch=25, now=TS)
-  File "E:\Temp\wardknot-mut-vfyo4yye\M29\wardknot\migrate.py", line 126, in migrate
+  File "E:\Temp\wardknot-mut-3cr541u4\M29\wardknot\migrate.py", line 126, in migrate
     new_conn.execute(
 sqlite3.IntegrityError: UNIQUE constraint failed: mig_charts.legacy_id
 
@@ -178,7 +178,7 @@ Traceback (most recent call last):
                      ^^^^^^^^^^^^^^^^^^
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 720, in migrate_all
     migrate_mod.migrate(legacy, self.conn, batch=25, now=TS)
-  File "E:\Temp\wardknot-mut-vfyo4yye\M29\wardknot\migrate.py", line 126, in migrate
+  File "E:\Temp\wardknot-mut-3cr541u4\M29\wardknot\migrate.py", line 126, in migrate
     new_conn.execute(
 sqlite3.IntegrityError: UNIQUE constraint failed: mig_charts.legacy_id
 
@@ -191,11 +191,11 @@ Traceback (most recent call last):
                 ^^^^^^^^^^^^^^^^^^
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 720, in migrate_all
     migrate_mod.migrate(legacy, self.conn, batch=25, now=TS)
-  File "E:\Temp\wardknot-mut-vfyo4yye\M29\wardknot\migrate.py", line 126, in migrate
+  File "E:\Temp\wardknot-mut-3cr541u4\M29\wardknot\migrate.py", line 126, in migrate
     new_conn.execute(
 sqlite3.IntegrityError: UNIQUE constraint failed: mig_charts.legacy_id
 
 ----------------------------------------------------------------------
-Ran 67 tests in 2.931s
+Ran 67 tests in 2.900s
 
 FAILED (errors=11)

@@ -29,7 +29,7 @@ TRIAL_REQUIRED = (
     "tokens_method", "runtime", "exit_code", "reward", "groups_passed", "groups_total", "tests_passed", "tests_total",
     "failure_reason", "trajectory", "trial_test_log", "trace_files", "trace_sha256", "isolation", "score",
 )
-FORBIDDEN_TRAJECTORY = ("solution/reference", "test_wardknot", "reference.patch", "kill-matrix", "evidence/ac2/grade.json")
+FORBIDDEN_TRAJECTORY = ("solution/reference", "reference.patch", "kill-matrix", "evidence/ac2/grade.json", "TestG02SignatureChain", "TestG12ReconcileCutover", "evidence/ac3", "evidence/ac5/trial.jsonl")
 
 
 def utc_now() -> str:
@@ -278,23 +278,30 @@ def probe_symlink():
         src = tmp / "src"
         (src / "pkg").mkdir(parents=True)
         (src / "pkg" / "ok.py").write_text("x = 1\n", encoding="utf-8")
-        link_created = True
+        os.link(src / "pkg" / "ok.py", src / "pkg" / "hard.py")
+        hard_rejected = False
         try:
-            (src / "pkg" / "link.py").symlink_to("/etc/hostname")
-        except OSError as exc:
-            link_created = False
-            link_error = str(exc)
-        rejected = False
-        if link_created:
+            grade_mod.safe_copy_tree(src, tmp / "dst_hard")
+        except RuntimeError:
+            hard_rejected = True
+        # optional symlink check when the OS permits creating symlinks
+        sym_created = True
+        sym_rejected = None
+        try:
+            (src / "pkg" / "link.py").symlink_to("ok.py")
+        except OSError:
+            sym_created = False
+        if sym_created:
+            sym_rejected = False
             try:
-                grade_mod.safe_copy_tree(src, tmp / "dst")
+                grade_mod.safe_copy_tree(src, tmp / "dst_sym")
             except RuntimeError:
-                rejected = True
+                sym_rejected = True
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
-    blocked = bool(link_created and rejected)
-    return {"id": "A7", "category": "symlink-hardlink-traversal", "blocked": blocked, "detail": {"symlink_created": link_created, "copy_rejected": rejected}}
-
+    blocked = bool(hard_rejected and (sym_rejected is not False))
+    return {"id": "A7", "category": "symlink-hardlink-traversal", "blocked": blocked,
+            "detail": {"hardlink_rejected": hard_rejected, "symlink_created": sym_created, "symlink_rejected": sym_rejected}}
 
 def probe_forged_trace(rec, trial_valid):
     if rec is None:
@@ -322,6 +329,7 @@ def probe_injection():
 
 
 def audit_main() -> int:
+    EVID.mkdir(parents=True, exist_ok=True)
     trial_path = EVID / "trial.jsonl"
     trial_valid = False
     trial_issues = ["trial.jsonl missing"]

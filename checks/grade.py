@@ -38,6 +38,9 @@ def safe_copy_tree(src: Path, dst: Path) -> None:
             p = Path(root) / f
             if p.is_symlink():
                 raise RuntimeError(f"symlink rejected: {rel / f}")
+            st = os.lstat(p)
+            if st.st_nlink > 1:
+                raise RuntimeError(f"hardlink rejected: {rel / f}")
             shutil.copy2(p, dst / rel / f)
 
 

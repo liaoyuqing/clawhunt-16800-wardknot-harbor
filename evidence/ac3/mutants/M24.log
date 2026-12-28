@@ -75,6 +75,6 @@ Traceback (most recent call last):
 AssertionError: AccessDenied not raised
 
 ----------------------------------------------------------------------
-Ran 67 tests in 3.722s
+Ran 67 tests in 3.017s
 
 FAILED (failures=1)

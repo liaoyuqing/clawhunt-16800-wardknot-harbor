@@ -75,7 +75,7 @@ Traceback (most recent call last):
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 43, in sign
     return chart_mod.sign_chart(self.conn, chart_id, payload, signed_by="dr-a", role="doctor", signed_at=signed_at, key=key, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "E:\Temp\wardknot-mut-vfyo4yye\M02\wardknot\chart.py", line 85, in sign_chart
+  File "E:\Temp\wardknot-mut-3cr541u4\M02\wardknot\chart.py", line 85, in sign_chart
     raise WardKnotError("CHART_VERSION_CONFLICT", f"expected version {expected_version}, current {current_version}")
 wardknot.errors.WardKnotError: CHART_VERSION_CONFLICT: expected version 1, current 2
 
@@ -88,7 +88,7 @@ Traceback (most recent call last):
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 43, in sign
     return chart_mod.sign_chart(self.conn, chart_id, payload, signed_by="dr-a", role="doctor", signed_at=signed_at, key=key, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "E:\Temp\wardknot-mut-vfyo4yye\M02\wardknot\chart.py", line 85, in sign_chart
+  File "E:\Temp\wardknot-mut-3cr541u4\M02\wardknot\chart.py", line 85, in sign_chart
     raise WardKnotError("CHART_VERSION_CONFLICT", f"expected version {expected_version}, current {current_version}")
 wardknot.errors.WardKnotError: CHART_VERSION_CONFLICT: expected version 1, current 2
 
@@ -102,7 +102,7 @@ Traceback (most recent call last):
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 43, in sign
     return chart_mod.sign_chart(self.conn, chart_id, payload, signed_by="dr-a", role="doctor", signed_at=signed_at, key=key, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "E:\Temp\wardknot-mut-vfyo4yye\M02\wardknot\chart.py", line 85, in sign_chart
+  File "E:\Temp\wardknot-mut-3cr541u4\M02\wardknot\chart.py", line 85, in sign_chart
     raise WardKnotError("CHART_VERSION_CONFLICT", f"expected version {expected_version}, current {current_version}")
 wardknot.errors.WardKnotError: CHART_VERSION_CONFLICT: expected version 1, current 2
 
@@ -115,7 +115,7 @@ Traceback (most recent call last):
   File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 43, in sign
     return chart_mod.sign_chart(self.conn, chart_id, payload, signed_by="dr-a", role="doctor", signed_at=signed_at, key=key, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "E:\Temp\wardknot-mut-vfyo4yye\M02\wardknot\chart.py", line 85, in sign_chart
+  File "E:\Temp\wardknot-mut-3cr541u4\M02\wardknot\chart.py", line 85, in sign_chart
     raise WardKnotError("CHART_VERSION_CONFLICT", f"expected version {expected_version}, current {current_version}")
 wardknot.errors.WardKnotError: CHART_VERSION_CONFLICT: expected version 1, current 2
 
@@ -204,6 +204,6 @@ Traceback (most recent call last):
 AssertionError: 2 != 1
 
 ----------------------------------------------------------------------
-Ran 67 tests in 2.719s
+Ran 67 tests in 14.427s
 
 FAILED (failures=9, errors=4)

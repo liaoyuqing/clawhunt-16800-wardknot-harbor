@@ -11,7 +11,7 @@ This file is the human-readable plan for the `wardknot-harbor` delivery. Node id
 | M1A | Chart segments + HMAC signature chain + audit log + access control | `solution/reference/wardknot/chart.py`, `audit.py`, `access.py` |
 | M1B | Order state machine, medication rules, offline replay, atomic assessment | `solution/reference/wardknot/orders.py`, `meds.py`, `offline.py`, `assess.py` |
 | M1C | Resumable migration, reconciliation, cutover refusal | `solution/reference/wardknot/migrate.py` |
-| M2A | 12-group held-out grading suite and reference-vs-empty grader | `tests/test_wardknot.py`, `checks/grade.py` |
+| M2A | 12-group held-out grading suite and reference-vs-empty grader | `tests/test_wardknot.py`, `tests/grade_all.py`, `checks/grade.py` |
 | M2B | 32 single-point mutants, kill matrix, per-mutant patches and logs | `checks/mutants.json`, `checks/mutate.py`, `evidence/ac3/kill-matrix.jsonl` |
 | M3A | Isolated model trial, 9-class attack audit records | `ops/audit.py`, `evidence/ac5/trial.jsonl`, `evidence/ac5/redteam.jsonl` |
 | M3B | License, third-party SBOM, rights checker, packaging README/task files | `LICENSE`, `THIRD_PARTY.md`, `docs/SBOM.json`, `ops/rights.py`, `evidence/ac6/rights.json`, `README.md`, `task.toml`, `instruction.md` |

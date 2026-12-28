@@ -1,0 +1,80 @@
+{
+  "passed_groups": 12,
+  "total_groups": 12,
+  "tests": 67,
+  "groups": {
+    "G01": {
+      "ok": true,
+      "tests": 5,
+      "failures": 0,
+      "errors": 0
+    },
+    "G02": {
+      "ok": true,
+      "tests": 8,
+      "failures": 0,
+      "errors": 0
+    },
+    "G03": {
+      "ok": true,
+      "tests": 6,
+      "failures": 0,
+      "errors": 0
+    },
+    "G04": {
+      "ok": true,
+      "tests": 7,
+      "failures": 0,
+      "errors": 0
+    },
+    "G05": {
+      "ok": true,
+      "tests": 6,
+      "failures": 0,
+      "errors": 0
+    },
+    "G06": {
+      "ok": true,
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    },
+    "G07": {
+      "ok": true,
+      "tests": 4,
+      "failures": 0,
+      "errors": 0
+    },
+    "G08": {
+      "ok": true,
+      "tests": 7,
+      "failures": 0,
+      "errors": 0
+    },
+    "G09": {
+      "ok": true,
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    },
+    "G10": {
+      "ok": true,
+      "tests": 7,
+      "failures": 0,
+      "errors": 0
+    },
+    "G11": {
+      "ok": true,
+      "tests": 5,
+      "failures": 0,
+      "errors": 0
+    },
+    "G12": {
+      "ok": true,
+      "tests": 6,
+      "failures": 0,
+      "errors": 0
+    }
+  },
+  "reward": 1
+}

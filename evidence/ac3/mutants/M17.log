@@ -97,6 +97,6 @@ AssertionError: 'applied' != 'duplicate'
 
 
 ----------------------------------------------------------------------
-Ran 67 tests in 4.223s
+Ran 67 tests in 2.306s
 
 FAILED (failures=2)

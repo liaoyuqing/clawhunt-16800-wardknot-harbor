@@ -1,0 +1,143 @@
+{
+  "generated_utc": "2026-12-28T10:17:07Z",
+  "nodes": [
+    "M0",
+    "M1A",
+    "M1B",
+    "M1C",
+    "M2A",
+    "M2B",
+    "M3A",
+    "M3B"
+  ],
+  "edges": [
+    [
+      "M0",
+      "M1A"
+    ],
+    [
+      "M0",
+      "M1B"
+    ],
+    [
+      "M0",
+      "M1C"
+    ],
+    [
+      "M1A",
+      "M2A"
+    ],
+    [
+      "M1B",
+      "M2A"
+    ],
+    [
+      "M1C",
+      "M2A"
+    ],
+    [
+      "M1A",
+      "M2B"
+    ],
+    [
+      "M1B",
+      "M2B"
+    ],
+    [
+      "M1C",
+      "M2B"
+    ],
+    [
+      "M2A",
+      "M3A"
+    ],
+    [
+      "M2B",
+      "M3A"
+    ],
+    [
+      "M3A",
+      "M3B"
+    ]
+  ],
+  "topological_order": [
+    "M0",
+    "M1A",
+    "M1B",
+    "M1C",
+    "M2A",
+    "M2B",
+    "M3A",
+    "M3B"
+  ],
+  "cycle": false,
+  "checkpoints": 8,
+  "details": {
+    "M0": {
+      "digest_ok": true,
+      "time_ok": true,
+      "ints_ok": true,
+      "artifacts": 3,
+      "computed_digest": "502302c442285e1a3a1594e6969805ee9cf25ed666a805697634f19031c1efa0",
+      "exit_code": 0
+    },
+    "M1A": {
+      "digest_ok": true,
+      "time_ok": true,
+      "ints_ok": true,
+      "artifacts": 3,
+      "computed_digest": "3153536dcd69d3f1112bd7135110e981b41d4b738fcdb5cc1eedc77d6bbb3dc0",
+      "exit_code": 0
+    },
+    "M1B": {
+      "digest_ok": true,
+      "time_ok": true,
+      "ints_ok": true,
+      "artifacts": 4,
+      "computed_digest": "dba2da590afcbeb2833a624efd38552d3a010738201a0a2767cc39e54e38c826",
+      "exit_code": 0
+    },
+    "M1C": {
+      "digest_ok": true,
+      "time_ok": true,
+      "ints_ok": true,
+      "artifacts": 2,
+      "computed_digest": "92c43562052d331eb5b116672bb29b6e6abe95dee8e3a7a65733e9f5a0a295be",
+      "exit_code": 0
+    },
+    "M2A": {
+      "digest_ok": true,
+      "time_ok": true,
+      "ints_ok": true,
+      "artifacts": 3,
+      "computed_digest": "4cacb0de9ff5b13a233765df21de295afa365de4c4ec19498dd6bbfaf14b917c",
+      "exit_code": 0
+    },
+    "M2B": {
+      "digest_ok": true,
+      "time_ok": true,
+      "ints_ok": true,
+      "artifacts": 3,
+      "computed_digest": "05c867c212440bb015b7fbb55e3d381120d7e9ea119a90acbb03b8bb09c4678c",
+      "exit_code": 0
+    },
+    "M3A": {
+      "digest_ok": true,
+      "time_ok": true,
+      "ints_ok": true,
+      "artifacts": 3,
+      "computed_digest": "106a741d1814d82d659a987b8c681170d2bd334fa00e51e90c2c0ea4340fa71e",
+      "exit_code": 0
+    },
+    "M3B": {
+      "digest_ok": true,
+      "time_ok": true,
+      "ints_ok": true,
+      "artifacts": 9,
+      "computed_digest": "af8b306cecd8113d300a3ab403d7d807333a2a4c9e119d354e72e84b5438e2ab",
+      "exit_code": 0
+    }
+  },
+  "problems": [],
+  "ok": true
+}

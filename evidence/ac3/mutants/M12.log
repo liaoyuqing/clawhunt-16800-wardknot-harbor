@@ -78,6 +78,6 @@ Traceback (most recent call last):
 AssertionError: WardKnotError not raised
 
 ----------------------------------------------------------------------
-Ran 67 tests in 2.604s
+Ran 67 tests in 3.049s
 
 FAILED (failures=1)

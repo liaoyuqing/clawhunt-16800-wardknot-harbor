@@ -90,6 +90,6 @@ First differing element 0:
 + (5, 5)
 
 ----------------------------------------------------------------------
-Ran 67 tests in 3.289s
+Ran 67 tests in 2.505s
 
 FAILED (failures=2)

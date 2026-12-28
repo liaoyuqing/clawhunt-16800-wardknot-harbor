@@ -1,0 +1,13 @@
+G01 PASS tests=5 failures=0 errors=0
+G02 PASS tests=8 failures=0 errors=0
+G03 PASS tests=6 failures=0 errors=0
+G04 PASS tests=7 failures=0 errors=0
+G05 PASS tests=6 failures=0 errors=0
+G06 PASS tests=3 failures=0 errors=0
+G07 PASS tests=4 failures=0 errors=0
+G08 PASS tests=7 failures=0 errors=0
+G09 PASS tests=3 failures=0 errors=0
+G10 PASS tests=7 failures=0 errors=0
+G11 PASS tests=5 failures=0 errors=0
+G12 PASS tests=6 failures=0 errors=0
+GRADE_GROUPS passed=12/12 tests=67 reward=1

@@ -75,6 +75,6 @@ Traceback (most recent call last):
 AssertionError: CutoverRefused not raised
 
 ----------------------------------------------------------------------
-Ran 67 tests in 2.965s
+Ran 67 tests in 2.784s
 
 FAILED (failures=1)

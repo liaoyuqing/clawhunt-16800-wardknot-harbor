@@ -78,6 +78,6 @@ AssertionError: 'applied' != 'stale'
 
 
 ----------------------------------------------------------------------
-Ran 67 tests in 2.923s
+Ran 67 tests in 2.249s
 
 FAILED (failures=1)

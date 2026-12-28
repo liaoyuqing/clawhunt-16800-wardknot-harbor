@@ -89,6 +89,6 @@ AssertionError: 'duplicate' != 'conflict'
 
 
 ----------------------------------------------------------------------
-Ran 67 tests in 2.920s
+Ran 67 tests in 2.072s
 
 FAILED (failures=2)

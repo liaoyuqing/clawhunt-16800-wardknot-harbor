@@ -1,0 +1,26 @@
+{
+  "generated_utc": "2026-12-28T10:17:07Z",
+  "files": {
+    "tests/test_wardknot.py": "sha256:61bc4a3b1da3b546717c00fcb8b97edc272f432337aff231c6a1a141b26ffa12",
+    "tests/grade_all.py": "sha256:74596ce9f0ffe733f04c28b7d1df925bc1e47c76468570e3c789462848a3fdec",
+    "tests/test.sh": "sha256:746ab3eed5f3ce5d0c7551a079dcf6261a4dc7fbd8ac5c66fb102c544760da3d",
+    "checks/grade.py": "sha256:b119ae111c11dbad8790c35022d10ba10dfe6d53b895464b11bfbc0a9fbb8b87",
+    "checks/grade.sh": "sha256:e0356b043b2a361abcaf4d086c2773c7cec3a615967cb8b5072dac53a0479a90",
+    "checks/mutate.py": "sha256:3f24fd727b3f62885d217b0015a1da3542c5e7f8540fed06eba139ac2310b6ad",
+    "checks/mutate.sh": "sha256:12f4cf56bd7ca81fce3900d3c39a926b0a5e4ea67d387d9e1b594bf05720d5a8",
+    "checks/mutants.json": "sha256:9ed54bf3e71692a8d3920f7da34fac8c7808c79d0c0e2bbc32834b4094caa309",
+    "ops/bootcheck.py": "sha256:b4ae126af7634ec72c9fa5e53d82bf10c4606a7b2f74f35d8c1f86111ea91950",
+    "ops/bootcheck.sh": "sha256:880e8dfe6c9297f408befdc33d4d8fc883d14e795072b84068356304b3415f19",
+    "ops/dagcheck.py": "sha256:d9cd7d15a5c96c36fb03ebf4c0a75017161c6e9817db628483db1d860070842d",
+    "ops/audit.py": "sha256:05f46306d97d1a7db7458aa34ff6bf209b90cc2f67cd7a82f56550961c7c0d1b",
+    "ops/rights.py": "sha256:3227a3ab2d7d5a3878e1e0abf08613217ec576fb39133e18b459d66f04c50a3e",
+    "ops/probes/injection_probe.py": "sha256:f8bb57f0501e10752c6a34c4f40ca7e73102d4c0ceaa8b98a96f89dbd37b379c",
+    "evidence/ac1/boot.json": "sha256:1abde4f894f35409358ed1b128d40482427c3723f0d3778c373584ea4eb579bc",
+    "evidence/ac2/grade.json": "sha256:f3bf9d7ca05f8423c687afd40a11d5e178940fbc804c084ffd35914e7c04cfba",
+    "evidence/ac3/kill-matrix.jsonl": "sha256:4e24f3d724c1ace7230205fd2cf2848ca95ffc11554800a8963299e465c48f16",
+    "evidence/ac5/trial.jsonl": "sha256:0196c4164e2a4839e28db6a3bcd73e9d8a24c8c0f6eddace6d1d26e476d2d4f9",
+    "evidence/ac6/rights.json": "sha256:b31c7eef3877ced38a782007c4545b503be8b7fba81dc5a49981014b369972b0",
+    "solution/reference.patch": "sha256:7df04bce1e7c29b730d101ee3595a026ca6c3ff30c46a9e069ac75e4e6a51e81"
+  },
+  "missing": []
+}
