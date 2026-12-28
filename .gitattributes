@@ -1,0 +1,6 @@
+# Keep LF line endings on every platform and in every clone: evidence digests and bash scripts depend on it.
+* text=auto eol=lf
+*.db binary
+*.png binary
+*.jpg binary
+*.pyc binary
