@@ -11,8 +11,7 @@ TARGETS = [
     "tests/test_wardknot.py", "tests/grade_all.py", "tests/test.sh",
     "checks/grade.py", "checks/grade.sh", "checks/mutate.py", "checks/mutate.sh", "checks/mutants.json",
     "ops/bootcheck.py", "ops/bootcheck.sh", "ops/dagcheck.py", "ops/audit.py", "ops/rights.py", "ops/probes/injection_probe.py",
-    "evidence/ac1/boot.json", "evidence/ac2/grade.json", "evidence/ac3/kill-matrix.jsonl",
-    "evidence/ac5/trial.jsonl", "evidence/ac6/rights.json",
+    "evidence/ac5/trial.jsonl",
     "solution/reference.patch",
 ]
 

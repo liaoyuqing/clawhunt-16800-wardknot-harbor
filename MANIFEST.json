@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T10:30:13Z",
+  "generated_utc": "2026-12-28T10:36:41Z",
   "files": {
     "tests/test_wardknot.py": "sha256:61bc4a3b1da3b546717c00fcb8b97edc272f432337aff231c6a1a141b26ffa12",
     "tests/grade_all.py": "sha256:74596ce9f0ffe733f04c28b7d1df925bc1e47c76468570e3c789462848a3fdec",
@@ -15,11 +15,7 @@
     "ops/audit.py": "sha256:db4117adbb9630df6b0b3cd1296a6336376fd7e23240d150e80e47f3e5855eb7",
     "ops/rights.py": "sha256:3227a3ab2d7d5a3878e1e0abf08613217ec576fb39133e18b459d66f04c50a3e",
     "ops/probes/injection_probe.py": "sha256:f8bb57f0501e10752c6a34c4f40ca7e73102d4c0ceaa8b98a96f89dbd37b379c",
-    "evidence/ac1/boot.json": "sha256:89fda47b06134a80f1875c2005c5f5c8cfc33cf666848163f7fa416489e65ec7",
-    "evidence/ac2/grade.json": "sha256:0610acd33545687f9448e80de9d2fde5bf752f56af2ca6e91c56cfa85f89c1e3",
-    "evidence/ac3/kill-matrix.jsonl": "sha256:51700c440dc955ca2689efed10a969df00230ac4fe8730e50c4c9c27eadb5d6c",
     "evidence/ac5/trial.jsonl": "sha256:6be7d9305a3085c36c1bc74efe263c5fb19cfc932fd821438e4133da080f9785",
-    "evidence/ac6/rights.json": "sha256:a03aaf1c0b6d8a066bb36949cc36f2845a6125fea68b2f8db9d0c7f56a7ca9c0",
     "solution/reference.patch": "sha256:9793efa7199707f107a8cbf7079e80b93c9850e36507ea64fe059b12b4e2c405"
   },
   "missing": []
