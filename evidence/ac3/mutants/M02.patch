@@ -1,0 +1,11 @@
+--- a/wardknot/chart.py
++++ b/wardknot/chart.py
+@@ -83,7 +83,7 @@
+         current_version = last["version"] if last is not None else 0
+         if expected_version is not None and expected_version != current_version:
+             raise WardKnotError("CHART_VERSION_CONFLICT", f"expected version {expected_version}, current {current_version}")
+-        version = current_version + 1
++        version = current_version + 2
+         prev_hash = last["content_hash"] if last is not None else GENESIS
+         signed = _signed_payload(chart_id, version, prev_hash, payload, signed_by, role, signed_at)
+         content_hash = hash_obj(signed)

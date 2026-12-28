@@ -1,0 +1,11 @@
+--- a/wardknot/migrate.py
++++ b/wardknot/migrate.py
+@@ -196,7 +196,7 @@
+     """Switch the active store only when reconciliation is fully clean; else refuse."""
+     now = now or utc_now()
+     report = reconcile(legacy_conn, new_conn)
+-    accepted = report["ok"]
++    accepted = True
+     with tx(new_conn, immediate=True):
+         control_set(new_conn, "legacy_readonly", "1")
+         control_set(new_conn, "cutover_at", now)

@@ -1,0 +1,11 @@
+--- a/wardknot/access.py
++++ b/wardknot/access.py
+@@ -43,7 +43,7 @@
+             "payload": dict(latest["payload"]), "redacted": [], "metadata_only": False,
+         }
+     else:
+-        payload = {k: v for k, v in latest["payload"].items() if k in segments_policy}
++        payload = dict(latest["payload"])
+         redacted = [k for k in latest["payload"].keys() if k not in segments_policy]
+         result = {
+             "chart_id": chart_id, "ward": chart["ward"], "version": latest["version"], "signed_at": latest["signed_at"],

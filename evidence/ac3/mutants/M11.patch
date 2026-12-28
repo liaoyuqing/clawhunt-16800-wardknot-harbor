@@ -1,0 +1,11 @@
+--- a/wardknot/meds.py
++++ b/wardknot/meds.py
+@@ -34,7 +34,7 @@
+             raise AdminRejected("ENCOUNTER_NOT_FOUND", order["encounter_id"])
+         if wristband != encounter["wristband"]:
+             raise AdminRejected("WRISTBAND", "wristband does not match the encounter")
+-        if not (order["dose_min_mg"] <= dose_mg <= order["dose_max_mg"]):
++        if not (order["dose_min_mg"] < dose_mg < order["dose_max_mg"]):
+             raise AdminRejected("DOSE_RANGE", f"dose {dose_mg} outside [{order['dose_min_mg']}, {order['dose_max_mg']}]")
+         if route != order["route"]:
+             raise AdminRejected("ROUTE", f"route {route!r} is not ordered ({order['route']!r})")

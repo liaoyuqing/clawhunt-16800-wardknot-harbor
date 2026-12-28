@@ -1,0 +1,9 @@
+--- a/wardknot/assess.py
++++ b/wardknot/assess.py
+@@ -34,5 +34,5 @@
+     except WardKnotError:
+         raise
+     except sqlite3.Error as exc:
+-        raise WardKnotError("OUTBOX_FAILED", f"assessment transaction rolled back: {exc}") from exc
++        return {"assessment_id": assessment_id, "alert_id": alert_id, "level": level, "content_hash": content_hash, "outbox_payload": payload}
+     return {"assessment_id": assessment_id, "alert_id": alert_id, "level": level, "content_hash": content_hash, "outbox_payload": payload}

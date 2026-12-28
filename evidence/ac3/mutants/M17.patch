@@ -1,0 +1,11 @@
+--- a/wardknot/offline.py
++++ b/wardknot/offline.py
+@@ -39,7 +39,7 @@
+         existing = conn.execute("SELECT * FROM offline_events WHERE event_id=?", (event_id,)).fetchone()
+         if existing is not None:
+             if existing["payload_hash"] == payload_hash:
+-                results.append({"event_id": event_id, "status": "duplicate"})
++                results.append({"event_id": event_id, "status": "applied"})
+             else:
+                 results.append({"event_id": event_id, "status": "conflict", "code": "OFFLINE_CONFLICT"})
+             continue

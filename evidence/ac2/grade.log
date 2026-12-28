@@ -1,0 +1,15 @@
+G01 ref=PASS empty=FAIL tests=5
+G02 ref=PASS empty=FAIL tests=8
+G03 ref=PASS empty=FAIL tests=6
+G04 ref=PASS empty=FAIL tests=7
+G05 ref=PASS empty=FAIL tests=6
+G06 ref=PASS empty=FAIL tests=3
+G07 ref=PASS empty=FAIL tests=4
+G08 ref=PASS empty=FAIL tests=7
+G09 ref=PASS empty=FAIL tests=3
+G10 ref=PASS empty=FAIL tests=7
+G11 ref=PASS empty=FAIL tests=5
+G12 ref=PASS empty=FAIL tests=6
+ref: 12/12 groups, 67/67 tests, patch=git apply
+empty: 0/12 groups, 0/67 tests
+GRADE ref=12/12 empty=0/12

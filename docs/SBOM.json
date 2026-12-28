@@ -1,0 +1,137 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:2dbd24a9-792f-54e3-b8fd-015567c344f6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-28T09:46:55Z",
+    "tools": [
+      {
+        "name": "wardknot-make-sbom",
+        "version": "1.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "wardknot-harbor@1.0.0",
+      "name": "wardknot-harbor",
+      "version": "1.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "workspace_tree_sha256",
+          "value": "75d0b3b0eba26da3c113653fb76a9db3020b2fcba7f9f3e1df42256daf02d2bb"
+        },
+        {
+          "name": "reference_tree_sha256",
+          "value": "e8d39c530e9a00681a0a8f42c23787549cff2a36ee21b0db861941bd639b505f"
+        },
+        {
+          "name": "tests_tree_sha256",
+          "value": "21ede21abbea7119afe6b533d74df3a770182ac0f57fab488c47e7d8f4e19d93"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "container",
+      "bom-ref": "python:3.11-slim",
+      "name": "python",
+      "version": "3.11-slim",
+      "licenses": [
+        {
+          "license": {
+            "id": "PSF-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://hub.docker.com/_/python"
+        }
+      ],
+      "properties": [
+        {
+          "name": "dockerRepoDigest",
+          "value": "python@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d"
+        },
+        {
+          "name": "distro",
+          "value": "Debian 12 bookworm-slim"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "cpython@3.11.18",
+      "name": "CPython",
+      "version": "3.11.18",
+      "licenses": [
+        {
+          "license": {
+            "id": "PSF-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.python.org/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bundledIn",
+          "value": "python:3.11-slim"
+        },
+        {
+          "name": "usage",
+          "value": "interpreter and standard library only"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "sqlite@3.40.1",
+      "name": "SQLite",
+      "version": "3.40.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.sqlite.org/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "bundledIn",
+          "value": "python:3.11-slim"
+        },
+        {
+          "name": "hostVersionUsedForEvidence",
+          "value": "3.46.1"
+        }
+      ]
+    }
+  ]
+}

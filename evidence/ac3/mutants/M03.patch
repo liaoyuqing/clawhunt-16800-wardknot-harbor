@@ -1,0 +1,11 @@
+--- a/wardknot/chart.py
++++ b/wardknot/chart.py
+@@ -84,7 +84,7 @@
+         if expected_version is not None and expected_version != current_version:
+             raise WardKnotError("CHART_VERSION_CONFLICT", f"expected version {expected_version}, current {current_version}")
+         version = current_version + 1
+-        prev_hash = last["content_hash"] if last is not None else GENESIS
++        prev_hash = GENESIS
+         signed = _signed_payload(chart_id, version, prev_hash, payload, signed_by, role, signed_at)
+         content_hash = hash_obj(signed)
+         sig = hmac_hex(sign_key(key), content_hash)

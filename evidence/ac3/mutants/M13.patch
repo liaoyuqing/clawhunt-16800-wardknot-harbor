@@ -1,0 +1,11 @@
+--- a/wardknot/meds.py
++++ b/wardknot/meds.py
+@@ -40,7 +40,7 @@
+             raise AdminRejected("ROUTE", f"route {route!r} is not ordered ({order['route']!r})")
+         start_dt = parse_utc(order["start_at"])
+         end_dt = parse_utc(order["end_at"])
+-        if not (start_dt <= administered_dt <= end_dt):
++        if not (start_dt < administered_dt < end_dt):
+             raise AdminRejected("TIME_WINDOW", f"{administered_at} outside [{order['start_at']}, {order['end_at']}]")
+         if order["prn"] and not (prn_reason or "").strip():
+             raise AdminRejected("PRN_REASON", "PRN administration requires a reason")

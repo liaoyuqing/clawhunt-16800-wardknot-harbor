@@ -1,0 +1,11 @@
+--- a/wardknot/meds.py
++++ b/wardknot/meds.py
+@@ -48,7 +48,7 @@
+         if existing is not None:
+             raise AdminRejected("DUPLICATE", admin_id)
+         record = {
+-            "admin_id": admin_id, "order_id": order_id, "order_version": order["version"],
++            "admin_id": admin_id, "order_id": order_id, "order_version": order["version"] - 1,
+             "dose_mg": dose_mg, "route": route, "administered_at": administered_at,
+             "wristband": wristband, "prn_reason": prn_reason, "nurse": nurse, "recorded_at": recorded_at,
+         }

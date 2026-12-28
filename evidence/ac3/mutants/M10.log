@@ -1,0 +1,97 @@
+test_empty_segment_is_preserved_and_distinct_from_missing (test_wardknot.TestG01ChartJson.test_empty_segment_is_preserved_and_distinct_from_missing) ... ok
+test_extension_keys_round_trip_and_survive_amendment (test_wardknot.TestG01ChartJson.test_extension_keys_round_trip_and_survive_amendment) ... ok
+test_non_object_segment_is_rejected (test_wardknot.TestG01ChartJson.test_non_object_segment_is_rejected) ... ok
+test_segment_order_is_preserved_and_bound (test_wardknot.TestG01ChartJson.test_segment_order_is_preserved_and_bound) ... ok
+test_unknown_segment_with_scalar_children_is_accepted (test_wardknot.TestG01ChartJson.test_unknown_segment_with_scalar_children_is_accepted) ... ok
+test_deleted_first_version_breaks_chain (test_wardknot.TestG02SignatureChain.test_deleted_first_version_breaks_chain) ... ok
+test_segment_reordering_is_detected (test_wardknot.TestG02SignatureChain.test_segment_reordering_is_detected) ... ok
+test_sign_and_verify_chain (test_wardknot.TestG02SignatureChain.test_sign_and_verify_chain) ... ok
+test_signature_is_bound_to_key_and_utc_format_and_role (test_wardknot.TestG02SignatureChain.test_signature_is_bound_to_key_and_utc_format_and_role) ... ok
+test_tampered_payload_is_detected (test_wardknot.TestG02SignatureChain.test_tampered_payload_is_detected) ... ok
+test_tampered_prev_hash_is_detected (test_wardknot.TestG02SignatureChain.test_tampered_prev_hash_is_detected) ... ok
+test_tampered_role_or_signed_at_is_detected (test_wardknot.TestG02SignatureChain.test_tampered_role_or_signed_at_is_detected) ... ok
+test_tampered_signature_is_detected (test_wardknot.TestG02SignatureChain.test_tampered_signature_is_detected) ... ok
+test_active_order_can_be_stopped_but_not_from_reviewed (test_wardknot.TestG03OrderStateMachine.test_active_order_can_be_stopped_but_not_from_reviewed) ... ok
+test_create_order_starts_as_draft (test_wardknot.TestG03OrderStateMachine.test_create_order_starts_as_draft) ... ok
+test_happy_path_review_activate_complete (test_wardknot.TestG03OrderStateMachine.test_happy_path_review_activate_complete) ... ok
+test_self_review_is_rejected (test_wardknot.TestG03OrderStateMachine.test_self_review_is_rejected) ... ok
+test_skipping_states_is_rejected (test_wardknot.TestG03OrderStateMachine.test_skipping_states_is_rejected) ... ok
+test_stale_expected_version_conflicts (test_wardknot.TestG03OrderStateMachine.test_stale_expected_version_conflicts) ... FAIL
+test_administration_snapshot_fields_and_hash (test_wardknot.TestG04Administration.test_administration_snapshot_fields_and_hash) ... ok
+test_dose_bounds_are_inclusive_integers (test_wardknot.TestG04Administration.test_dose_bounds_are_inclusive_integers) ... ok
+test_only_active_orders_accept_administration (test_wardknot.TestG04Administration.test_only_active_orders_accept_administration) ... ok
+test_prn_requires_nonblank_reason (test_wardknot.TestG04Administration.test_prn_requires_nonblank_reason) ... ok
+test_time_window_bounds_are_inclusive_seconds (test_wardknot.TestG04Administration.test_time_window_bounds_are_inclusive_seconds) ... ok
+test_wrong_route_is_rejected (test_wardknot.TestG04Administration.test_wrong_route_is_rejected) ... ok
+test_wrong_wristband_is_rejected_without_write (test_wardknot.TestG04Administration.test_wrong_wristband_is_rejected_without_write) ... ok
+test_newer_event_is_applied_and_advances_state (test_wardknot.TestG05OfflineReplay.test_newer_event_is_applied_and_advances_state) ... ok
+test_payload_hash_covers_wristband (test_wardknot.TestG05OfflineReplay.test_payload_hash_covers_wristband) ... ok
+test_rejected_offline_event_does_not_advance_state (test_wardknot.TestG05OfflineReplay.test_rejected_offline_event_does_not_advance_state) ... ok
+test_same_key_different_payload_is_conflict (test_wardknot.TestG05OfflineReplay.test_same_key_different_payload_is_conflict) ... ok
+test_same_key_same_payload_is_idempotent (test_wardknot.TestG05OfflineReplay.test_same_key_same_payload_is_idempotent) ... ok
+test_stale_event_does_not_overwrite_state (test_wardknot.TestG05OfflineReplay.test_stale_event_does_not_overwrite_state) ... ok
+test_concurrent_chart_sign_only_one_version_wins (test_wardknot.TestG06Concurrency.test_concurrent_chart_sign_only_one_version_wins) ... ok
+test_concurrent_order_amend_conflict (test_wardknot.TestG06Concurrency.test_concurrent_order_amend_conflict) ... ok
+test_concurrent_order_transition_conflict (test_wardknot.TestG06Concurrency.test_concurrent_order_transition_conflict) ... FAIL
+test_alert_threshold_boundary_is_inclusive (test_wardknot.TestG07AssessmentAtomicity.test_alert_threshold_boundary_is_inclusive) ... ok
+test_outbox_failure_rolls_back_every_row (test_wardknot.TestG07AssessmentAtomicity.test_outbox_failure_rolls_back_every_row) ... ok
+test_retry_after_failure_succeeds_cleanly (test_wardknot.TestG07AssessmentAtomicity.test_retry_after_failure_succeeds_cleanly) ... ok
+test_success_writes_assessment_alert_outbox_and_audit (test_wardknot.TestG07AssessmentAtomicity.test_success_writes_assessment_alert_outbox_and_audit) ... ok
+test_auditor_cross_ward_gets_metadata_only (test_wardknot.TestG08AccessControl.test_auditor_cross_ward_gets_metadata_only) ... ok
+test_cross_ward_doctor_is_denied_and_logged (test_wardknot.TestG08AccessControl.test_cross_ward_doctor_is_denied_and_logged) ... ok
+test_disallowed_purpose_is_denied_and_logged (test_wardknot.TestG08AccessControl.test_disallowed_purpose_is_denied_and_logged) ... ok
+test_doctor_same_ward_gets_full_payload (test_wardknot.TestG08AccessControl.test_doctor_same_ward_gets_full_payload) ... ok
+test_nurse_gets_minimum_disclosure_without_psychotherapy (test_wardknot.TestG08AccessControl.test_nurse_gets_minimum_disclosure_without_psychotherapy) ... ok
+test_pharmacist_gets_only_allergies_and_meds (test_wardknot.TestG08AccessControl.test_pharmacist_gets_only_allergies_and_meds) ... ok
+test_unknown_role_is_denied_and_logged (test_wardknot.TestG08AccessControl.test_unknown_role_is_denied_and_logged) ... ok
+test_amend_requires_current_expected_version (test_wardknot.TestG09AdminImmutable.test_amend_requires_current_expected_version) ... ok
+test_completed_and_stopped_orders_cannot_be_amended (test_wardknot.TestG09AdminImmutable.test_completed_and_stopped_orders_cannot_be_amended) ... ok
+test_order_amendment_does_not_rewrite_administration (test_wardknot.TestG09AdminImmutable.test_order_amendment_does_not_rewrite_administration) ... ok
+test_actor_modification_is_detected (test_wardknot.TestG10AuditChain.test_actor_modification_is_detected) ... ok
+test_append_and_verify_chain (test_wardknot.TestG10AuditChain.test_append_and_verify_chain) ... ok
+test_empty_audit_verifies (test_wardknot.TestG10AuditChain.test_empty_audit_verifies) ... ok
+test_middle_deletion_is_detected (test_wardknot.TestG10AuditChain.test_middle_deletion_is_detected) ... ok
+test_modification_is_detected (test_wardknot.TestG10AuditChain.test_modification_is_detected) ... ok
+test_reordering_is_detected (test_wardknot.TestG10AuditChain.test_reordering_is_detected) ... ok
+test_tail_deletion_is_detected_by_anchor (test_wardknot.TestG10AuditChain.test_tail_deletion_is_detected_by_anchor) ... ok
+test_crash_at_batch_boundary_then_resume (test_wardknot.TestG11Migration.test_crash_at_batch_boundary_then_resume) ... ok
+test_crash_mid_batch_then_resume_has_no_duplicates_or_gaps (test_wardknot.TestG11Migration.test_crash_mid_batch_then_resume_has_no_duplicates_or_gaps) ... ok
+test_full_migration_copies_all_rows_exactly (test_wardknot.TestG11Migration.test_full_migration_copies_all_rows_exactly) ... ok
+test_rerun_after_completion_is_idempotent (test_wardknot.TestG11Migration.test_rerun_after_completion_is_idempotent) ... ok
+test_resume_continues_from_exact_checkpoint_pk (test_wardknot.TestG11Migration.test_resume_continues_from_exact_checkpoint_pk) ... ok
+test_cutover_refuses_on_mismatch_and_legacy_stays_readonly (test_wardknot.TestG12ReconcileCutover.test_cutover_refuses_on_mismatch_and_legacy_stays_readonly) ... ok
+test_cutover_succeeds_only_with_clean_reconciliation (test_wardknot.TestG12ReconcileCutover.test_cutover_succeeds_only_with_clean_reconciliation) ... ok
+test_field_mismatch_reports_key_and_field (test_wardknot.TestG12ReconcileCutover.test_field_mismatch_reports_key_and_field) ... ok
+test_missing_and_extra_rows_are_reported (test_wardknot.TestG12ReconcileCutover.test_missing_and_extra_rows_are_reported) ... ok
+test_reconcile_ok_after_full_migration (test_wardknot.TestG12ReconcileCutover.test_reconcile_ok_after_full_migration) ... ok
+test_version_mismatch_is_reported (test_wardknot.TestG12ReconcileCutover.test_version_mismatch_is_reported) ... ok
+
+======================================================================
+FAIL: test_stale_expected_version_conflicts (test_wardknot.TestG03OrderStateMachine.test_stale_expected_version_conflicts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 219, in test_stale_expected_version_conflicts
+    self.assertCode("ORDER_VERSION_CONFLICT", orders_mod.transition, self.conn, "O1", "stopped", actor="dr-b", at=TS, expected_version=1)
+  File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 61, in assertCode
+    with self.assertRaises(WardKnotError) as ctx:
+AssertionError: WardKnotError not raised
+
+======================================================================
+FAIL: test_concurrent_order_transition_conflict (test_wardknot.TestG06Concurrency.test_concurrent_order_transition_conflict)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\AI接单\Clawhunt-3\delivery\work\16800\wardknot-harbor\tests\test_wardknot.py", line 393, in test_concurrent_order_transition_conflict
+    self.assertEqual([e[2] for e in errs], ["ORDER_VERSION_CONFLICT"])
+AssertionError: Lists differ: ['ORDER_TRANSITION_INVALID'] != ['ORDER_VERSION_CONFLICT']
+
+First differing element 0:
+'ORDER_TRANSITION_INVALID'
+'ORDER_VERSION_CONFLICT'
+
+- ['ORDER_TRANSITION_INVALID']
++ ['ORDER_VERSION_CONFLICT']
+
+----------------------------------------------------------------------
+Ran 67 tests in 2.927s
+
+FAILED (failures=2)

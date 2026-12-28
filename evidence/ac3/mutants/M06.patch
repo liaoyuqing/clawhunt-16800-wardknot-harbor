@@ -1,0 +1,11 @@
+--- a/wardknot/chart.py
++++ b/wardknot/chart.py
+@@ -73,7 +73,7 @@
+         raise WardKnotError("SIGN_ROLE_INVALID", f"role {role!r} cannot sign charts")
+     if not isinstance(signed_by, str) or not signed_by.strip():
+         raise WardKnotError("SIGNER_REQUIRED", "signed_by is required")
+-    parse_utc(signed_at)
++    None  # mutant: signed_at format not validated
+     payload_json = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+     with tx(conn):
+         chart = conn.execute("SELECT chart_id FROM charts WHERE chart_id=?", (chart_id,)).fetchone()

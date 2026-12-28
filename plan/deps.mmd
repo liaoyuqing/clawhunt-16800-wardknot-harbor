@@ -1,0 +1,21 @@
+flowchart TD
+    M0["M0 data/spec contract"]
+    M1A["M1A chart + signature + audit"]
+    M1B["M1B orders + meds + offline + assess"]
+    M1C["M1C migration + reconcile"]
+    M2A["M2A grading suite 12 groups"]
+    M2B["M2B 32 mutants kill matrix"]
+    M3A["M3A model trial + red-team audit"]
+    M3B["M3B license + SBOM + package"]
+    M0 --> M1A
+    M0 --> M1B
+    M0 --> M1C
+    M1A --> M2A
+    M1B --> M2A
+    M1C --> M2A
+    M1A --> M2B
+    M1B --> M2B
+    M1C --> M2B
+    M2A --> M3A
+    M2B --> M3A
+    M3A --> M3B

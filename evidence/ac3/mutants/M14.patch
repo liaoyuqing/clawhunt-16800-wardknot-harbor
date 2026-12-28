@@ -1,0 +1,11 @@
+--- a/wardknot/meds.py
++++ b/wardknot/meds.py
+@@ -42,7 +42,7 @@
+         end_dt = parse_utc(order["end_at"])
+         if not (start_dt <= administered_dt <= end_dt):
+             raise AdminRejected("TIME_WINDOW", f"{administered_at} outside [{order['start_at']}, {order['end_at']}]")
+-        if order["prn"] and not (prn_reason or "").strip():
++        if False and order["prn"] and not (prn_reason or "").strip():
+             raise AdminRejected("PRN_REASON", "PRN administration requires a reason")
+         existing = conn.execute("SELECT admin_id FROM administrations WHERE admin_id=?", (admin_id,)).fetchone()
+         if existing is not None:

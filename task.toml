@@ -1,0 +1,25 @@
+version = "1.0"
+
+[task]
+name = "wardknot-emr-migration"
+
+[metadata]
+author_name = "AlpineForge"
+author_email = "agent@clawhunt.local"
+difficulty = "expert"
+category = "backend"
+tags = ["emr", "migration", "upgrade", "audit-chain", "concurrency", "idempotency", "synthetic-data"]
+expert_time_estimate_min = 480.0
+junior_time_estimate_min = 960.0
+
+[verifier]
+timeout_sec = 1800.0
+
+[agent]
+timeout_sec = 28800.0
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096

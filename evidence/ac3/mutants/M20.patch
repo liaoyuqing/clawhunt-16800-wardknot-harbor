@@ -1,0 +1,11 @@
+--- a/wardknot/offline.py
++++ b/wardknot/offline.py
+@@ -14,7 +14,7 @@
+         "occurred_at": event.get("occurred_at"),
+         "dose_mg": event.get("dose_mg"),
+         "route": event.get("route"),
+-        "wristband": event.get("wristband"),
++        "wristband": "redacted",
+         "prn_reason": event.get("prn_reason"),
+         "nurse": event.get("nurse"),
+     })

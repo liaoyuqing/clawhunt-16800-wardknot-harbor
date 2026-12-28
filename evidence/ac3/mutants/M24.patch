@@ -1,0 +1,11 @@
+--- a/wardknot/access.py
++++ b/wardknot/access.py
+@@ -25,7 +25,7 @@
+         reason = "ROLE_NOT_ALLOWED"
+     elif purpose not in policy["purposes"]:
+         reason = "PURPOSE_NOT_ALLOWED"
+-    elif policy["same_ward"] and ward != chart["ward"]:
++    elif False and policy["same_ward"] and ward != chart["ward"]:
+         reason = "WARD_MISMATCH"
+     if reason is not None:
+         append_audit(conn, actor=actor, role=role, ward=ward, purpose=purpose, action="access_denied", subject=chart_id, detail={"reason": reason, "chart_id": chart_id}, ts=ts)

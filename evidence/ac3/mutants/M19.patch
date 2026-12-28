@@ -1,0 +1,11 @@
+--- a/wardknot/offline.py
++++ b/wardknot/offline.py
+@@ -45,7 +45,7 @@
+             continue
+         state = conn.execute("SELECT * FROM offline_state WHERE order_id=?", (order_id,)).fetchone()
+         latest = state["latest_occurred_at"] if state is not None else None
+-        if latest is not None and occurred_at < latest:
++        if False and latest is not None and occurred_at < latest:
+             with tx(conn):
+                 _record_event(conn, event_id, order_id, occurred_at, payload_hash, 0, "stale", now)
+             results.append({"event_id": event_id, "status": "stale", "latest": latest})

@@ -1,0 +1,11 @@
+--- a/wardknot/orders.py
++++ b/wardknot/orders.py
+@@ -106,7 +106,7 @@
+         raise WardKnotError("ORDER_TRANSITION_INVALID", f"unknown target status {to_status!r}")
+     with tx(conn):
+         current = current_order(conn, order_id)
+-        if expected_version is not None and expected_version != current["version"]:
++        if False and expected_version is not None and expected_version != current["version"]:
+             raise WardKnotError("ORDER_VERSION_CONFLICT", f"expected version {expected_version}, current {current['version']}")
+         if to_status not in ALLOWED_TRANSITIONS[current["status"]]:
+             raise WardKnotError("ORDER_TRANSITION_INVALID", f"{current['status']} -> {to_status} is not allowed")

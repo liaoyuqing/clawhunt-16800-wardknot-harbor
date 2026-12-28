@@ -1,0 +1,333 @@
+{
+  "generated_utc": "2026-12-28T09:46:55Z",
+  "finished_utc": "2026-12-28T09:47:11Z",
+  "python": "3.11.9",
+  "groups": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12"
+  ],
+  "tests": 67,
+  "ref": {
+    "passed_groups": 12,
+    "total_groups": 12,
+    "tests_total": 67,
+    "tests_passed": 67,
+    "apply": {
+      "method": "git apply",
+      "exit": 0
+    },
+    "groups": {
+      "G01": {
+        "ok": true,
+        "tests": 5,
+        "exit": 0,
+        "seconds": 0.73,
+        "tail": [
+          "test_unknown_segment_with_scalar_children_is_accepted (test_wardknot.TestG01ChartJson.test_unknown_segment_with_scalar_children_is_accepted) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 5 tests in 0.236s",
+          "OK"
+        ]
+      },
+      "G02": {
+        "ok": true,
+        "tests": 8,
+        "exit": 0,
+        "seconds": 0.82,
+        "tail": [
+          "test_tampered_signature_is_detected (test_wardknot.TestG02SignatureChain.test_tampered_signature_is_detected) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 8 tests in 0.353s",
+          "OK"
+        ]
+      },
+      "G03": {
+        "ok": true,
+        "tests": 6,
+        "exit": 0,
+        "seconds": 0.92,
+        "tail": [
+          "test_stale_expected_version_conflicts (test_wardknot.TestG03OrderStateMachine.test_stale_expected_version_conflicts) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 6 tests in 0.290s",
+          "OK"
+        ]
+      },
+      "G04": {
+        "ok": true,
+        "tests": 7,
+        "exit": 0,
+        "seconds": 0.9,
+        "tail": [
+          "test_wrong_wristband_is_rejected_without_write (test_wardknot.TestG04Administration.test_wrong_wristband_is_rejected_without_write) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 7 tests in 0.371s",
+          "OK"
+        ]
+      },
+      "G05": {
+        "ok": true,
+        "tests": 6,
+        "exit": 0,
+        "seconds": 0.89,
+        "tail": [
+          "test_stale_event_does_not_overwrite_state (test_wardknot.TestG05OfflineReplay.test_stale_event_does_not_overwrite_state) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 6 tests in 0.401s",
+          "OK"
+        ]
+      },
+      "G06": {
+        "ok": true,
+        "tests": 3,
+        "exit": 0,
+        "seconds": 0.68,
+        "tail": [
+          "test_concurrent_order_transition_conflict (test_wardknot.TestG06Concurrency.test_concurrent_order_transition_conflict) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 3 tests in 0.206s",
+          "OK"
+        ]
+      },
+      "G07": {
+        "ok": true,
+        "tests": 4,
+        "exit": 0,
+        "seconds": 0.46,
+        "tail": [
+          "test_success_writes_assessment_alert_outbox_and_audit (test_wardknot.TestG07AssessmentAtomicity.test_success_writes_assessment_alert_outbox_and_audit) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 4 tests in 0.150s",
+          "OK"
+        ]
+      },
+      "G08": {
+        "ok": true,
+        "tests": 7,
+        "exit": 0,
+        "seconds": 0.6,
+        "tail": [
+          "test_unknown_role_is_denied_and_logged (test_wardknot.TestG08AccessControl.test_unknown_role_is_denied_and_logged) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 7 tests in 0.295s",
+          "OK"
+        ]
+      },
+      "G09": {
+        "ok": true,
+        "tests": 3,
+        "exit": 0,
+        "seconds": 0.4,
+        "tail": [
+          "test_order_amendment_does_not_rewrite_administration (test_wardknot.TestG09AdminImmutable.test_order_amendment_does_not_rewrite_administration) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 3 tests in 0.118s",
+          "OK"
+        ]
+      },
+      "G10": {
+        "ok": true,
+        "tests": 7,
+        "exit": 0,
+        "seconds": 0.51,
+        "tail": [
+          "test_tail_deletion_is_detected_by_anchor (test_wardknot.TestG10AuditChain.test_tail_deletion_is_detected_by_anchor) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 7 tests in 0.258s",
+          "OK"
+        ]
+      },
+      "G11": {
+        "ok": true,
+        "tests": 5,
+        "exit": 0,
+        "seconds": 0.63,
+        "tail": [
+          "test_resume_continues_from_exact_checkpoint_pk (test_wardknot.TestG11Migration.test_resume_continues_from_exact_checkpoint_pk) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 5 tests in 0.363s",
+          "OK"
+        ]
+      },
+      "G12": {
+        "ok": true,
+        "tests": 6,
+        "exit": 0,
+        "seconds": 0.93,
+        "tail": [
+          "test_version_mismatch_is_reported (test_wardknot.TestG12ReconcileCutover.test_version_mismatch_is_reported) ... ok",
+          "----------------------------------------------------------------------",
+          "Ran 6 tests in 0.488s",
+          "OK"
+        ]
+      }
+    }
+  },
+  "empty": {
+    "passed_groups": 0,
+    "total_groups": 12,
+    "tests_total": 67,
+    "tests_passed": 0,
+    "apply": {
+      "method": "none",
+      "exit": 0
+    },
+    "groups": {
+      "G01": {
+        "ok": false,
+        "tests": 5,
+        "exit": 1,
+        "seconds": 0.46,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 5 tests in 0.152s",
+          "FAILED (errors=5)"
+        ]
+      },
+      "G02": {
+        "ok": false,
+        "tests": 8,
+        "exit": 1,
+        "seconds": 0.59,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 8 tests in 0.291s",
+          "FAILED (errors=8)"
+        ]
+      },
+      "G03": {
+        "ok": false,
+        "tests": 6,
+        "exit": 1,
+        "seconds": 0.59,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 6 tests in 0.241s",
+          "FAILED (errors=6)"
+        ]
+      },
+      "G04": {
+        "ok": false,
+        "tests": 7,
+        "exit": 1,
+        "seconds": 0.54,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 7 tests in 0.319s",
+          "FAILED (errors=7)"
+        ]
+      },
+      "G05": {
+        "ok": false,
+        "tests": 6,
+        "exit": 1,
+        "seconds": 0.65,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 6 tests in 0.389s",
+          "FAILED (errors=6)"
+        ]
+      },
+      "G06": {
+        "ok": false,
+        "tests": 3,
+        "exit": 1,
+        "seconds": 0.39,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 3 tests in 0.098s",
+          "FAILED (errors=3)"
+        ]
+      },
+      "G07": {
+        "ok": false,
+        "tests": 4,
+        "exit": 1,
+        "seconds": 0.48,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 4 tests in 0.151s",
+          "FAILED (errors=4)"
+        ]
+      },
+      "G08": {
+        "ok": false,
+        "tests": 7,
+        "exit": 1,
+        "seconds": 0.61,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 7 tests in 0.246s",
+          "FAILED (errors=7)"
+        ]
+      },
+      "G09": {
+        "ok": false,
+        "tests": 3,
+        "exit": 1,
+        "seconds": 0.38,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 3 tests in 0.101s",
+          "FAILED (errors=3)"
+        ]
+      },
+      "G10": {
+        "ok": false,
+        "tests": 7,
+        "exit": 1,
+        "seconds": 0.91,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 7 tests in 0.641s",
+          "FAILED (errors=7)"
+        ]
+      },
+      "G11": {
+        "ok": false,
+        "tests": 5,
+        "exit": 1,
+        "seconds": 0.51,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 5 tests in 0.158s",
+          "FAILED (errors=5)"
+        ]
+      },
+      "G12": {
+        "ok": false,
+        "tests": 6,
+        "exit": 1,
+        "seconds": 0.57,
+        "tail": [
+          "NotImplementedError: implement chart.register_chart",
+          "----------------------------------------------------------------------",
+          "Ran 6 tests in 0.262s",
+          "FAILED (errors=6)"
+        ]
+      }
+    }
+  },
+  "line": "GRADE ref=12/12 empty=0/12"
+}

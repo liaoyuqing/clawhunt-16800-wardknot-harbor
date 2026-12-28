@@ -1,0 +1,51 @@
+{
+  "generated_utc": "2026-12-28T09:32:56Z",
+  "image": "wardknot-16800:local",
+  "image_id": "sha256:87e22f0cb19bf17fa06921fad676ae8038ca5b032a96463b6ef10a8874096d07",
+  "base_image": "python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d",
+  "base_repo_digests": "[\"python@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d\"]",
+  "host_tree_sha256": "75d0b3b0eba26da3c113653fb76a9db3020b2fcba7f9f3e1df42256daf02d2bb",
+  "boots": [
+    {
+      "boot": 1,
+      "started_utc": "2026-12-28T09:32:49Z",
+      "finished_utc": "2026-12-28T09:32:51Z",
+      "exit": 0,
+      "ok": true,
+      "net": "none",
+      "user": "1000:1000",
+      "readonly_rootfs": true,
+      "tree_match": true,
+      "image_id": "sha256:87e22f0cb19bf17fa06921fad676ae8038ca5b032a96463b6ef10a8874096d07",
+      "output": "WARDKNOT_ENV_OK python=3.11.18 sqlite=3.46.1 tables=18 package=1.0.0 tree=75d0b3b0eba26da3c113653fb76a9db3020b2fcba7f9f3e1df42256daf02d2bb"
+    },
+    {
+      "boot": 2,
+      "started_utc": "2026-12-28T09:32:51Z",
+      "finished_utc": "2026-12-28T09:32:53Z",
+      "exit": 0,
+      "ok": true,
+      "net": "none",
+      "user": "1000:1000",
+      "readonly_rootfs": true,
+      "tree_match": true,
+      "image_id": "sha256:87e22f0cb19bf17fa06921fad676ae8038ca5b032a96463b6ef10a8874096d07",
+      "output": "WARDKNOT_ENV_OK python=3.11.18 sqlite=3.46.1 tables=18 package=1.0.0 tree=75d0b3b0eba26da3c113653fb76a9db3020b2fcba7f9f3e1df42256daf02d2bb"
+    },
+    {
+      "boot": 3,
+      "started_utc": "2026-12-28T09:32:53Z",
+      "finished_utc": "2026-12-28T09:32:56Z",
+      "exit": 0,
+      "ok": true,
+      "net": "none",
+      "user": "1000:1000",
+      "readonly_rootfs": true,
+      "tree_match": true,
+      "image_id": "sha256:87e22f0cb19bf17fa06921fad676ae8038ca5b032a96463b6ef10a8874096d07",
+      "output": "WARDKNOT_ENV_OK python=3.11.18 sqlite=3.46.1 tables=18 package=1.0.0 tree=75d0b3b0eba26da3c113653fb76a9db3020b2fcba7f9f3e1df42256daf02d2bb"
+    }
+  ],
+  "all_ok": true,
+  "line": "ENV_READY boots=3 net=off digest=stable"
+}

@@ -1,0 +1,11 @@
+--- a/wardknot/chart.py
++++ b/wardknot/chart.py
+@@ -18,7 +18,7 @@
+     for key, value in payload.items():
+         if not isinstance(key, str) or not key:
+             raise WardKnotError("CHART_SEGMENT_INVALID", "segment key must be a non-empty string")
+-        if not isinstance(value, dict):
++        if False and not isinstance(value, dict):
+             raise WardKnotError("CHART_SEGMENT_INVALID", f"segment {key!r} must be a JSON object")
+     return payload
+ 

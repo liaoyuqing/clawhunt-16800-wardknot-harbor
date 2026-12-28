@@ -1,0 +1,11 @@
+--- a/wardknot/canonical.py
++++ b/wardknot/canonical.py
+@@ -11,7 +11,7 @@
+ from .errors import WardKnotError
+ 
+ UTC_Z_FORMAT = "%Y-%m-%dT%H:%M:%SZ"
+-GENESIS = "0" * 64
++GENESIS = "1" * 64
+ DEFAULT_SIGN_KEY = "wardknot-synthetic-sign-key-v1"
+ 
+ 

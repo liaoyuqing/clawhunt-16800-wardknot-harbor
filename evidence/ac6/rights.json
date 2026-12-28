@@ -1,0 +1,52 @@
+{
+  "generated_utc": "2026-12-28T09:41:18Z",
+  "checks": {
+    "license_apache2": true,
+    "train_grant": true,
+    "sbom_format": true,
+    "third_party_complete": true,
+    "unknown_licenses_zero": true,
+    "seed_deterministic": true,
+    "seed_seed_sensitive": true,
+    "no_email_or_phone_in_seed": true,
+    "synthetic_prefixes": true,
+    "injection_marker_present": true,
+    "synthetic_all": true,
+    "seed_digests": {
+      "seed_20261228_rows": 135,
+      "seed_digest": "2b64da5bbff589ca4ba2939af6d5b21064c68befc72efe56a692a80eaf1815ad"
+    }
+  },
+  "components": [
+    {
+      "name": "python",
+      "version": "3.11-slim",
+      "licenses": [
+        "PSF-2.0"
+      ],
+      "has_license": true,
+      "listed_in_THIRD_PARTY": true
+    },
+    {
+      "name": "CPython",
+      "version": "3.11.18",
+      "licenses": [
+        "PSF-2.0"
+      ],
+      "has_license": true,
+      "listed_in_THIRD_PARTY": true
+    },
+    {
+      "name": "SQLite",
+      "version": "3.40.1",
+      "licenses": [
+        "Public Domain"
+      ],
+      "has_license": true,
+      "listed_in_THIRD_PARTY": true
+    }
+  ],
+  "unknown": 0,
+  "ok": true,
+  "line": "RIGHTS_OK synthetic=all unknown=0 train=allowed"
+}

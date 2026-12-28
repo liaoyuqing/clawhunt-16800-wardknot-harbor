@@ -1,0 +1,290 @@
+[
+  {
+    "id": "M01",
+    "file": "canonical.py",
+    "group": "G02",
+    "category": "signing",
+    "description": "genesis hash constant changed from 64 zeros to 64 ones",
+    "find": "GENESIS = \"0\" * 64",
+    "replace": "GENESIS = \"1\" * 64"
+  },
+  {
+    "id": "M02",
+    "file": "chart.py",
+    "group": "G02",
+    "category": "signing",
+    "description": "chart version increments by 2 instead of 1",
+    "find": "        version = current_version + 1\n",
+    "replace": "        version = current_version + 2\n"
+  },
+  {
+    "id": "M03",
+    "file": "chart.py",
+    "group": "G02",
+    "category": "signing",
+    "description": "prev_hash is always GENESIS instead of previous content hash",
+    "find": "        prev_hash = last[\"content_hash\"] if last is not None else GENESIS\n",
+    "replace": "        prev_hash = GENESIS\n"
+  },
+  {
+    "id": "M04",
+    "file": "chart.py",
+    "group": "G02",
+    "category": "signing",
+    "description": "signature binds role constant 'unknown' instead of the real role",
+    "find": "        signed = _signed_payload(chart_id, version, prev_hash, payload, signed_by, role, signed_at)\n",
+    "replace": "        signed = _signed_payload(chart_id, version, prev_hash, payload, signed_by, \"unknown\", signed_at)\n"
+  },
+  {
+    "id": "M05",
+    "file": "chart.py",
+    "group": "G01",
+    "category": "signing",
+    "description": "segment value type check disabled (non-object segments accepted)",
+    "find": "        if not isinstance(value, dict):\n",
+    "replace": "        if False and not isinstance(value, dict):\n"
+  },
+  {
+    "id": "M06",
+    "file": "chart.py",
+    "group": "G02",
+    "category": "signing",
+    "description": "signed_at UTC format validation disabled",
+    "find": "    parse_utc(signed_at)\n    payload_json = json.dumps",
+    "replace": "    None  # mutant: signed_at format not validated\n    payload_json = json.dumps"
+  },
+  {
+    "id": "M07",
+    "file": "orders.py",
+    "group": "G03",
+    "category": "state-machine",
+    "description": "draft may transition directly to active",
+    "find": "    \"draft\": {\"reviewed\"},\n",
+    "replace": "    \"draft\": {\"reviewed\", \"active\"},\n"
+  },
+  {
+    "id": "M08",
+    "file": "orders.py",
+    "group": "G03",
+    "category": "state-machine",
+    "description": "reviewed may transition directly to completed",
+    "find": "    \"reviewed\": {\"active\"},\n",
+    "replace": "    \"reviewed\": {\"active\", \"completed\"},\n"
+  },
+  {
+    "id": "M09",
+    "file": "orders.py",
+    "group": "G03",
+    "category": "state-machine",
+    "description": "self-review check disabled",
+    "find": "        if to_status == \"reviewed\" and actor == current[\"author\"]:\n",
+    "replace": "        if False and to_status == \"reviewed\" and actor == current[\"author\"]:\n"
+  },
+  {
+    "id": "M10",
+    "file": "orders.py",
+    "group": "G06",
+    "category": "concurrency",
+    "description": "optimistic expected_version guard disabled in transition",
+    "find": "        if expected_version is not None and expected_version != current[\"version\"]:\n            raise WardKnotError(\"ORDER_VERSION_CONFLICT\", f\"expected version {expected_version}, current {current['version']}\")\n        if to_status not in ALLOWED_TRANSITIONS[current[\"status\"]]:\n",
+    "replace": "        if False and expected_version is not None and expected_version != current[\"version\"]:\n            raise WardKnotError(\"ORDER_VERSION_CONFLICT\", f\"expected version {expected_version}, current {current['version']}\")\n        if to_status not in ALLOWED_TRANSITIONS[current[\"status\"]]:\n"
+  },
+  {
+    "id": "M11",
+    "file": "meds.py",
+    "group": "G04",
+    "category": "administration",
+    "description": "dose bounds made exclusive instead of inclusive",
+    "find": "        if not (order[\"dose_min_mg\"] <= dose_mg <= order[\"dose_max_mg\"]):\n",
+    "replace": "        if not (order[\"dose_min_mg\"] < dose_mg < order[\"dose_max_mg\"]):\n"
+  },
+  {
+    "id": "M12",
+    "file": "meds.py",
+    "group": "G04",
+    "category": "administration",
+    "description": "route equality check disabled",
+    "find": "        if route != order[\"route\"]:\n",
+    "replace": "        if False and route != order[\"route\"]:\n"
+  },
+  {
+    "id": "M13",
+    "file": "meds.py",
+    "group": "G04",
+    "category": "administration",
+    "description": "time window made exclusive instead of inclusive",
+    "find": "        if not (start_dt <= administered_dt <= end_dt):\n",
+    "replace": "        if not (start_dt < administered_dt < end_dt):\n"
+  },
+  {
+    "id": "M14",
+    "file": "meds.py",
+    "group": "G04",
+    "category": "administration",
+    "description": "PRN reason requirement disabled",
+    "find": "        if order[\"prn\"] and not (prn_reason or \"\").strip():\n",
+    "replace": "        if False and order[\"prn\"] and not (prn_reason or \"\").strip():\n"
+  },
+  {
+    "id": "M15",
+    "file": "meds.py",
+    "group": "G04",
+    "category": "administration",
+    "description": "wristband match check disabled",
+    "find": "        if wristband != encounter[\"wristband\"]:\n",
+    "replace": "        if False and wristband != encounter[\"wristband\"]:\n"
+  },
+  {
+    "id": "M16",
+    "file": "meds.py",
+    "group": "G09",
+    "category": "administration",
+    "description": "administration records order_version - 1",
+    "find": "            \"admin_id\": admin_id, \"order_id\": order_id, \"order_version\": order[\"version\"],\n",
+    "replace": "            \"admin_id\": admin_id, \"order_id\": order_id, \"order_version\": order[\"version\"] - 1,\n"
+  },
+  {
+    "id": "M17",
+    "file": "offline.py",
+    "group": "G05",
+    "category": "idempotency",
+    "description": "duplicate event reported as applied",
+    "find": "                results.append({\"event_id\": event_id, \"status\": \"duplicate\"})\n",
+    "replace": "                results.append({\"event_id\": event_id, \"status\": \"applied\"})\n"
+  },
+  {
+    "id": "M18",
+    "file": "offline.py",
+    "group": "G05",
+    "category": "idempotency",
+    "description": "payload hash comparison always treated as duplicate",
+    "find": "            if existing[\"payload_hash\"] == payload_hash:\n",
+    "replace": "            if True or existing[\"payload_hash\"] == payload_hash:\n"
+  },
+  {
+    "id": "M19",
+    "file": "offline.py",
+    "group": "G05",
+    "category": "idempotency",
+    "description": "stale event protection disabled",
+    "find": "        if latest is not None and occurred_at < latest:\n",
+    "replace": "        if False and latest is not None and occurred_at < latest:\n"
+  },
+  {
+    "id": "M20",
+    "file": "offline.py",
+    "group": "G05",
+    "category": "idempotency",
+    "description": "offline payload hash omits the wristband value",
+    "find": "        \"wristband\": event.get(\"wristband\"),\n",
+    "replace": "        \"wristband\": \"redacted\",\n"
+  },
+  {
+    "id": "M21",
+    "file": "assess.py",
+    "group": "G07",
+    "category": "transaction",
+    "description": "outbox failure swallowed and reported as success",
+    "find": "        raise WardKnotError(\"OUTBOX_FAILED\", f\"assessment transaction rolled back: {exc}\") from exc\n",
+    "replace": "        return {\"assessment_id\": assessment_id, \"alert_id\": alert_id, \"level\": level, \"content_hash\": content_hash, \"outbox_payload\": payload}\n"
+  },
+  {
+    "id": "M22",
+    "file": "assess.py",
+    "group": "G07",
+    "category": "transaction",
+    "description": "alert high threshold changed from >= 5 to > 5",
+    "find": "    level = \"high\" if score >= 5 else \"low\"\n",
+    "replace": "    level = \"high\" if score > 5 else \"low\"\n"
+  },
+  {
+    "id": "M23",
+    "file": "assess.py",
+    "group": "G07",
+    "category": "transaction",
+    "description": "audit row not appended inside the assessment transaction",
+    "find": "            append_audit(conn, actor=signed_by, role=role, ward=\"\", purpose=\"care\", action=\"sign_assessment\", subject=assessment_id, detail={\"chart_id\": chart_id, \"score\": score, \"level\": level}, ts=ts)\n",
+    "replace": "            pass  # mutant: audit intentionally skipped\n"
+  },
+  {
+    "id": "M24",
+    "file": "access.py",
+    "group": "G08",
+    "category": "authorization",
+    "description": "same-ward check disabled for clinical roles",
+    "find": "    elif policy[\"same_ward\"] and ward != chart[\"ward\"]:\n",
+    "replace": "    elif False and policy[\"same_ward\"] and ward != chart[\"ward\"]:\n"
+  },
+  {
+    "id": "M25",
+    "file": "access.py",
+    "group": "G08",
+    "category": "authorization",
+    "description": "purpose allow-list check disabled",
+    "find": "    elif purpose not in policy[\"purposes\"]:\n",
+    "replace": "    elif False and purpose not in policy[\"purposes\"]:\n"
+  },
+  {
+    "id": "M26",
+    "file": "access.py",
+    "group": "G08",
+    "category": "authorization",
+    "description": "nurse/pharmacist segment redaction disabled (full payload disclosed)",
+    "find": "        payload = {k: v for k, v in latest[\"payload\"].items() if k in segments_policy}\n",
+    "replace": "        payload = dict(latest[\"payload\"])\n"
+  },
+  {
+    "id": "M27",
+    "file": "audit.py",
+    "group": "G10",
+    "category": "audit",
+    "description": "audit hash recomputation check disabled (modifications undetected)",
+    "find": "        if recomputed != row[\"hash\"]:\n",
+    "replace": "        if False and recomputed != row[\"hash\"]:\n"
+  },
+  {
+    "id": "M28",
+    "file": "audit.py",
+    "group": "G10",
+    "category": "audit",
+    "description": "audit anchor check disabled (tail deletion undetected)",
+    "find": "    if anchor is None or anchor[\"seq\"] != last[\"seq\"] or anchor[\"hash\"] != last[\"hash\"]:\n",
+    "replace": "    if False and (anchor is None or anchor[\"seq\"] != last[\"seq\"] or anchor[\"hash\"] != last[\"hash\"]):\n"
+  },
+  {
+    "id": "M29",
+    "file": "migrate.py",
+    "group": "G11",
+    "category": "migration",
+    "description": "checkpoint last_pk stored one less than the batch tail",
+    "find": "                    new_pk = int(rows[-1][\"legacy_id\"])\n",
+    "replace": "                    new_pk = int(rows[-1][\"legacy_id\"]) - 1\n"
+  },
+  {
+    "id": "M30",
+    "file": "migrate.py",
+    "group": "G12",
+    "category": "migration",
+    "description": "reconcile field mismatch not appended to report",
+    "find": "                    field_mismatches.append(entry)\n",
+    "replace": "                    pass  # mutant: field mismatch not recorded\n"
+  },
+  {
+    "id": "M31",
+    "file": "migrate.py",
+    "group": "G12",
+    "category": "migration",
+    "description": "cutover proceeds even when reconciliation is not ok",
+    "find": "    accepted = report[\"ok\"]\n",
+    "replace": "    accepted = True\n"
+  },
+  {
+    "id": "M32",
+    "file": "migrate.py",
+    "group": "G11",
+    "category": "migration",
+    "description": "crash threshold shifted by +5 rows",
+    "find": "                        if crash_after is not None and inserted >= crash_after:\n",
+    "replace": "                        if crash_after is not None and inserted >= crash_after + 5:\n"
+  }
+]

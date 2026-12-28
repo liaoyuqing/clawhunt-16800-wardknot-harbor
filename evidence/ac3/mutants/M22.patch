@@ -1,0 +1,11 @@
+--- a/wardknot/assess.py
++++ b/wardknot/assess.py
+@@ -14,7 +14,7 @@
+     parse_utc(ts)
+     if isinstance(score, bool) or not isinstance(score, int):
+         raise WardKnotError("ASSESSMENT_INVALID", "score must be an integer")
+-    level = "high" if score >= 5 else "low"
++    level = "high" if score > 5 else "low"
+     alert_id = "alert-" + assessment_id
+     content_hash = hash_obj({"assessment_id": assessment_id, "chart_id": chart_id, "score": score, "signed_by": signed_by, "role": role, "signed_at": ts})
+     message = f"assessment {assessment_id} score {score} requires early review" if level == "high" else f"assessment {assessment_id} score {score} recorded"

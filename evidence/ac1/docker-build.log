@@ -1,0 +1,42 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 651B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.0s
+
+#4 [1/4] FROM docker.io/library/python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d
+#4 resolve docker.io/library/python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d 0.1s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 856B done
+#5 DONE 0.0s
+
+#6 [3/4] COPY workspace/ /workspace/
+#6 CACHED
+
+#7 [2/4] WORKDIR /workspace
+#7 CACHED
+
+#8 [4/4] RUN groupadd --gid 1000 wardknot     && useradd --uid 1000 --gid 1000 --no-create-home --shell /usr/sbin/nologin wardknot     && chown -R wardknot:wardknot /workspace
+#8 CACHED
+
+#9 exporting to image
+#9 exporting layers done
+#9 exporting manifest sha256:30a91286edf68132c65ebafb3f8d5e487f13872ee9153f0d04b79145d2c05a61 done
+#9 exporting config sha256:0144f1bf0abecd0b2b2f97163bc0e42cb549487f79d24602847da30b500a8252 done
+#9 exporting attestation manifest sha256:9da9e5fc9f276ac19ffd82711f204a2f946d2add6a5b9e2478784f9ad01db243 0.0s done
+#9 exporting manifest list sha256:87e22f0cb19bf17fa06921fad676ae8038ca5b032a96463b6ef10a8874096d07 0.0s done
+#9 naming to docker.io/library/wardknot-16800:local
+#9 naming to docker.io/library/wardknot-16800:local done
+#9 unpacking to docker.io/library/wardknot-16800:local 0.0s done
+#9 DONE 0.3s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/559l3ngimi3nb2wfayt51e5o0

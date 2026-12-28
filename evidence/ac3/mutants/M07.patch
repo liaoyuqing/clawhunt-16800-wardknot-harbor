@@ -1,0 +1,11 @@
+--- a/wardknot/orders.py
++++ b/wardknot/orders.py
+@@ -7,7 +7,7 @@
+ 
+ STATUSES = ("draft", "reviewed", "active", "completed", "stopped")
+ ALLOWED_TRANSITIONS = {
+-    "draft": {"reviewed"},
++    "draft": {"reviewed", "active"},
+     "reviewed": {"active"},
+     "active": {"completed", "stopped"},
+     "completed": set(),

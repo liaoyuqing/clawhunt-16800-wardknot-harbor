@@ -1,0 +1,11 @@
+--- a/wardknot/assess.py
++++ b/wardknot/assess.py
+@@ -30,7 +30,7 @@
+             conn.execute("INSERT INTO assessments(assessment_id, chart_id, score, signed_by, role, signed_at, content_hash) VALUES (?,?,?,?,?,?,?)", (assessment_id, chart_id, score, signed_by, role, ts, content_hash))
+             conn.execute("INSERT INTO alerts(alert_id, assessment_id, level, message, created_at) VALUES (?,?,?,?,?)", (alert_id, assessment_id, level, message, ts))
+             conn.execute("INSERT INTO outbox(topic, payload_json, created_at) VALUES (?,?,?)", ("wardknot.assessment.signed", payload, ts))
+-            append_audit(conn, actor=signed_by, role=role, ward="", purpose="care", action="sign_assessment", subject=assessment_id, detail={"chart_id": chart_id, "score": score, "level": level}, ts=ts)
++            pass  # mutant: audit intentionally skipped
+     except WardKnotError:
+         raise
+     except sqlite3.Error as exc:

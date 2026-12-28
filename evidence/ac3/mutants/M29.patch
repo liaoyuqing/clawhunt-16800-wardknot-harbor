@@ -1,0 +1,11 @@
+--- a/wardknot/migrate.py
++++ b/wardknot/migrate.py
+@@ -133,7 +133,7 @@
+                                 {"table": name, "attempted_this_run": inserted, "committed_rows": committed},
+                                 "simulated crash; current batch rolled back",
+                             )
+-                    new_pk = int(rows[-1]["legacy_id"])
++                    new_pk = int(rows[-1]["legacy_id"]) - 1
+                     new_conn.execute(
+                         "UPDATE migration_state SET last_pk=?, migrated_rows=migrated_rows+? WHERE table_name=?",
+                         (new_pk, len(rows), name),

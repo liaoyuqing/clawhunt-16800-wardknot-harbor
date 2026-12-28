@@ -1,0 +1,11 @@
+--- a/wardknot/migrate.py
++++ b/wardknot/migrate.py
+@@ -128,7 +128,7 @@
+                             tuple(row[col] for col in cols),
+                         )
+                         inserted += 1
+-                        if crash_after is not None and inserted >= crash_after:
++                        if crash_after is not None and inserted >= crash_after + 5:
+                             raise MigrationInterrupted(
+                                 {"table": name, "attempted_this_run": inserted, "committed_rows": committed},
+                                 "simulated crash; current batch rolled back",
