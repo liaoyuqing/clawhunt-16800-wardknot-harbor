@@ -18,7 +18,7 @@ def tree_digest(root: Path) -> str:
         dirs[:] = sorted(d for d in dirs if d != "__pycache__")
         for name in sorted(files):
             p = Path(base) / name
-            items.append(p.relative_to(root).as_posix() + ":" + hashlib.sha256(p.read_bytes()).hexdigest())
+            items.append(p.relative_to(root).as_posix() + ":" + hashlib.sha256(p.read_bytes().replace(b"\r\n", b"\n")).hexdigest())
     return hashlib.sha256("\n".join(items).encode("utf-8")).hexdigest()
 
 

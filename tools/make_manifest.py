@@ -25,7 +25,7 @@ def main() -> int:
         if not p.is_file():
             missing.append(rel)
             continue
-        entries[rel] = "sha256:" + hashlib.sha256(p.read_bytes()).hexdigest()
+        entries[rel] = "sha256:" + hashlib.sha256(p.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
     manifest = {"generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "files": entries, "missing": missing}
     (REPO / "MANIFEST.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     print(f"MANIFEST_OK files={len(entries)} missing={len(missing)}")

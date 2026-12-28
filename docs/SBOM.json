@@ -4,7 +4,7 @@
   "serialNumber": "urn:uuid:2dbd24a9-792f-54e3-b8fd-015567c344f6",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-28T09:46:55Z",
+    "timestamp": "2026-12-28T10:30:04Z",
     "tools": [
       {
         "name": "wardknot-make-sbom",
@@ -26,7 +26,7 @@
       "properties": [
         {
           "name": "workspace_tree_sha256",
-          "value": "75d0b3b0eba26da3c113653fb76a9db3020b2fcba7f9f3e1df42256daf02d2bb"
+          "value": "71db64dddcd7cd1ac112206b2079d6b28a03945778f878122e60a13084fb94c2"
         },
         {
           "name": "reference_tree_sha256",

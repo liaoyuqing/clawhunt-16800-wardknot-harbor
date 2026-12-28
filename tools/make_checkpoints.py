@@ -24,7 +24,7 @@ NODES = [
 def digest_files(paths) -> str:
     lines = []
     for rel in sorted(paths):
-        lines.append(rel + ":" + hashlib.sha256((REPO / rel).read_bytes()).hexdigest())
+        lines.append(rel + ":" + hashlib.sha256((REPO / rel).read_bytes().replace(b"\r\n", b"\n")).hexdigest())
     return hashlib.sha256("\n".join(lines).encode("utf-8")).hexdigest()
 
 

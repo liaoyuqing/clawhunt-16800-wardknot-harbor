@@ -22,7 +22,7 @@ def main() -> int:
         diff = list(difflib.unified_diff(old, new, fromfile="a/" + rel, tofile="b/" + rel, n=3))
         chunks.append("diff --git a/" + rel + " b/" + rel + "\n")
         chunks.extend(diff)
-    OUT.write_text("".join(chunks), encoding="utf-8")
+    OUT.write_bytes("".join(chunks).encode("utf-8"))
     print(f"PATCH_OK files_changed={changed} bytes={OUT.stat().st_size}")
     return 0
 
