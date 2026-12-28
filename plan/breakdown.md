@@ -12,9 +12,9 @@ This file is the human-readable plan for the `wardknot-harbor` delivery. Node id
 | M1B | Order state machine, medication rules, offline replay, atomic assessment | `solution/reference/wardknot/orders.py`, `meds.py`, `offline.py`, `assess.py` |
 | M1C | Resumable migration, reconciliation, cutover refusal | `solution/reference/wardknot/migrate.py` |
 | M2A | 12-group held-out grading suite and reference-vs-empty grader | `tests/test_wardknot.py`, `tests/grade_all.py`, `checks/grade.py` |
-| M2B | 32 single-point mutants, kill matrix, per-mutant patches and logs | `checks/mutants.json`, `checks/mutate.py`, `evidence/ac3/kill-matrix.jsonl` |
-| M3A | Isolated model trial, 9-class attack audit records | `ops/audit.py`, `evidence/ac5/trial.jsonl`, `evidence/ac5/redteam.jsonl` |
-| M3B | License, third-party SBOM, rights checker, packaging README/task files | `LICENSE`, `THIRD_PARTY.md`, `docs/SBOM.json`, `ops/rights.py`, `evidence/ac6/rights.json`, `README.md`, `task.toml`, `instruction.md` |
+| M2B | 32 single-point mutants, kill matrix, per-mutant patches and logs | `checks/mutants.json`, `checks/mutate.py`, `checks/mutate.sh` |
+| M3A | Isolated model trial, 9-class attack audit records | `ops/audit.py`, `ops/prepare_trial.py`, `ops/probes/injection_probe.py`, `evidence/ac5/trial.jsonl` |
+| M3B | License, third-party SBOM, rights checker, packaging README/task files | `LICENSE`, `NOTICE`, `THIRD_PARTY.md`, `docs/SBOM.json`, `ops/rights.py`, `tools/make_sbom.py`, `README.md`, `task.toml`, `instruction.md` |
 
 ## Dependencies
 
@@ -57,7 +57,10 @@ flowchart TD
 - `exit_code`: exit status of the node's verification command (0 = pass).
 
 `python ops/dagcheck.py` recomputes every digest, parses the mermaid edges, rejects missing nodes,
-cycles or changed artifacts, and writes `evidence/ac4/dag.json`.
+cycles or changed artifacts, and writes `evidence/ac4/dag.json`. Checkpoint artifacts are static
+source/config/digest inputs only; regenerable evidence outputs (`evidence/ac3/kill-matrix.jsonl`,
+`evidence/ac5/redteam.jsonl`, `evidence/ac6/rights.json`) are intentionally excluded so any command
+order in a fresh clone keeps the DAG valid.
 
 ## Verification commands
 

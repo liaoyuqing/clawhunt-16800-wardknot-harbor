@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T10:36:40Z",
+  "generated_utc": "2026-12-28T10:39:51Z",
   "nodes": [
     "M0",
     "M1A",
@@ -78,7 +78,7 @@
       "time_ok": true,
       "ints_ok": true,
       "artifacts": 3,
-      "computed_digest": "1e48994411f08c4776c8583a439adf8fb63b2e20860cdee1165e854c4f1a5ee4",
+      "computed_digest": "a6bbc2e7b0c29a910d6244df3d107f2cdb135b0c6ae9cb25543283d5cc7878cf",
       "exit_code": 0
     },
     "M1A": {
@@ -118,15 +118,15 @@
       "time_ok": true,
       "ints_ok": true,
       "artifacts": 3,
-      "computed_digest": "ba40657c2e8c0d3653907a100ea48e950895e659db4e5c586d088679a9b67988",
+      "computed_digest": "b05dcc30f8587e24497a56770371367d1035db6bd7c0fbe0da2244252dce7ecc",
       "exit_code": 0
     },
     "M3A": {
       "digest_ok": true,
       "time_ok": true,
       "ints_ok": true,
-      "artifacts": 3,
-      "computed_digest": "dac8846b43978d7386e6921dc92697c0ac9e8313bbd71a4e25313081cd7c3197",
+      "artifacts": 4,
+      "computed_digest": "8df594a8be8cbd7e9e1f0ea3b48b748d613675a7a18d8c81c64776dc86fbe960",
       "exit_code": 0
     },
     "M3B": {
@@ -134,7 +134,7 @@
       "time_ok": true,
       "ints_ok": true,
       "artifacts": 9,
-      "computed_digest": "2cd87cfc536fad65a48651cb6057324c53ebac6308fbabacb0890069a7f03f96",
+      "computed_digest": "a807d81226027d0549319f5b7f09cce1ed98d2167353842924d3f3fa3ccc2cf1",
       "exit_code": 0
     }
   },

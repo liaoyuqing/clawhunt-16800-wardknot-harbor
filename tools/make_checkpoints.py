@@ -15,9 +15,9 @@ NODES = [
     ("M1B", "order state machine + medication rules + offline replay + atomic assessment", ["solution/reference/wardknot/orders.py", "solution/reference/wardknot/meds.py", "solution/reference/wardknot/offline.py", "solution/reference/wardknot/assess.py"], ["M0"]),
     ("M1C", "resumable migration + reconciliation + cutover", ["solution/reference/wardknot/migrate.py", "environment/workspace/seed_data.py"], ["M0"]),
     ("M2A", "12-group hidden grading suite and grader", ["tests/test_wardknot.py", "tests/grade_all.py", "checks/grade.py"], ["M1A", "M1B", "M1C"]),
-    ("M2B", "32 single-point mutants, kill matrix, patches and logs", ["checks/mutants.json", "checks/mutate.py", "evidence/ac3/kill-matrix.jsonl"], ["M1A", "M1B", "M1C"]),
-    ("M3A", "isolated model trial and 9-class red-team audit", ["ops/audit.py", "evidence/ac5/trial.jsonl", "evidence/ac5/redteam.jsonl"], ["M2A", "M2B"]),
-    ("M3B", "license, SBOM, rights checker, packaging", ["LICENSE", "NOTICE", "THIRD_PARTY.md", "docs/SBOM.json", "ops/rights.py", "evidence/ac6/rights.json", "README.md", "task.toml", "instruction.md"], ["M3A"]),
+    ("M2B", "32 single-point mutants, kill matrix, patches and logs", ["checks/mutants.json", "checks/mutate.py", "checks/mutate.sh"], ["M1A", "M1B", "M1C"]),
+    ("M3A", "isolated model trial and 9-class red-team audit", ["ops/audit.py", "ops/prepare_trial.py", "ops/probes/injection_probe.py", "evidence/ac5/trial.jsonl"], ["M2A", "M2B"]),
+    ("M3B", "license, SBOM, rights checker, packaging", ["LICENSE", "NOTICE", "THIRD_PARTY.md", "docs/SBOM.json", "ops/rights.py", "tools/make_sbom.py", "README.md", "task.toml", "instruction.md"], ["M3A"]),
 ]
 
 
